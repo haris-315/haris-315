@@ -6,7 +6,7 @@
   <a href="https://hariszahid.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-hariszahid.is--a.dev-ff5a1f?style=for-the-badge&labelColor=0a0a09" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/haris-zahid-762b49370"><img src="https://img.shields.io/badge/LinkedIn-haris--zahid-1c1b19?style=for-the-badge&logo=linkedin&logoColor=ff5a1f&labelColor=0a0a09" alt="LinkedIn"/></a>
   <a href="mailto:hariseldev@gmail.com"><img src="https://img.shields.io/badge/Email-hariseldev%40gmail.com-1c1b19?style=for-the-badge&logo=gmail&logoColor=ff5a1f&labelColor=0a0a09" alt="Email"/></a>
-  <a href="https://wa.me/923150398498"><img src="https://img.shields.io/badge/WhatsApp-%2B92_315_0398498-1c1b19?style=for-the-badge&logo=whatsapp&logoColor=ff5a1f&labelColor=0a0a09" alt="WhatsApp"/></a>
+  <a href="https://wa.me/923205412138"><img src="https://img.shields.io/badge/WhatsApp-%2B92_315_0398498-1c1b19?style=for-the-badge&logo=whatsapp&logoColor=ff5a1f&labelColor=0a0a09" alt="WhatsApp"/></a>
 </p>
 
 <img src="assets/glance.png" alt="4+ years building cross-platform apps in production · ~30 live projects on servers I run · shipped to iOS, Android and Web · 1 owner: design, build, deploy, operate" width="100%"/>
